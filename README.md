@@ -1,15 +1,17 @@
 # Hi, I'm aigerimffm 👋
 
-Developer focused on application and infrastructure security.
+Developer building secure B2B and EdTech products. My B2B sales background helps me choose the right problems to solve.
 
-## Focus areas
+## What I'm building
 
+- **Security assessment SaaS** – finds vulnerabilities, helps fix them, and re-checks the result. *In development.*
+- **KZ7** – the infrastructure behind my products.
+
+## Security skills
+
+- **Blue Team / SOC** – security monitoring and response
 - **Incident Response**
 - **Web / Network Pentesting**
 - **Security Tooling**
 
-## What I'm building
-
-A SaaS tool for security assessment: it finds vulnerabilities, helps fix them, and re-checks the result.
-
-*In development. The code is currently private.*
+*Most of my code is in private repositories.*
